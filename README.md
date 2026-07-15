@@ -6,8 +6,8 @@ an Ark UI component initializes Zag's focus-visible manager.
 ## Branches
 
 - `working`: the closest known-good versions: Storybook 10.4.6 and Vitest 4.1.9.
-- `broken`: upgrades Storybook to 10.5.0 and Vitest to 4.1.10; it reproduces
-  the failure.
+- `broken`: upgrades only `storybook`, `@storybook/addon-vitest`, and
+  `@storybook/react-vite` to 10.5.0; it reproduces the failure.
 
 Both branches use Ark UI 5.37.2, React 19.2.7, and Playwright 1.61.1.
 
