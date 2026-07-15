@@ -29,6 +29,10 @@ setupGlobalFocusEvents @zag-js/focus-visible/dist/index.mjs
 trackFocusVisible @zag-js/switch/dist/switch.machine.mjs
 ```
 
+The story also asserts that `HTMLElement.prototype.focus` remains a native
+method. That assertion makes the GitHub Actions job fail on `broken` rather
+than merely logging Vitest's unhandled error.
+
 ## Why this happens
 
 Storybook's test preview replaces `HTMLElement.prototype.focus` with an
